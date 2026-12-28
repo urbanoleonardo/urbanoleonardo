@@ -8,11 +8,11 @@ Most of my industry work is private, so this is where I build in public.
 
 ### Building now
 
-**[Household Planner](https://github.com/urbanoleonardo/household-planner)** simulates a household's wealth across life events such as a new job or a house move. It combines Bayesian calibration of economic models with a Monte Carlo engine and a web app that works on mobile.
+**[Household Planner](https://github.com/urbanoleonardo/household-planner)** simulates a household's wealth across life events such as a new job or a house move. It combines economic models fitted to historical data with a Monte Carlo engine and a web app that works on mobile.
 
 ### How I build
 
-I build with coding agents. Cloud agents write small, stacked PRs, and separate agents review code, product, and UX before anything merges. See the [workflow](https://github.com/urbanoleonardo/household-planner/blob/main/AGENTS.md).
+I build with coding agents. Cloud agents write small, stacked PRs, and separate agents review code, product, and UX before anything merges. See the [merged PRs](https://github.com/urbanoleonardo/household-planner/pulls?q=is%3Apr+is%3Amerged).
 
 ### 2027: a new product every 3 weeks
 
