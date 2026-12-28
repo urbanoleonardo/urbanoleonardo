@@ -1,8 +1,10 @@
 ## Hi, I'm Leonardo
 
-I'm an ML Engineering Manager at Mastercard, where I work on fraud. I build production ML decision systems for fintech and marketplace platforms, from strategy to deployment, across fraud, risk, safety, and revenue optimisation. Before Mastercard, I led ML work at Cleo and Bolt.
+I'm an ML Engineering Manager at Mastercard, where I work on fraud.
 
-I started out in robotics research at EPFL, working on machine learning for human-robot collaboration and human intent prediction. I also co-authored an [IEEE RO-MAN 2019 paper](https://doi.org/10.1109/RO-MAN46459.2019.8956399) evaluating an industrial robotic assistant.
+I build production ML decision systems for fintech and marketplace platforms, from strategy to deployment, across fraud, risk, safety, and revenue optimisation. Before Mastercard, I led ML work at Cleo, Bolt, and other companies.
+
+I started out in robotics research at EPFL, working on machine learning for human-robot collaboration and human intent prediction.
 
 Most of my industry work is private, so this is where I build in public.
 
