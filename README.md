@@ -26,3 +26,4 @@ I use these products to refine how I orchestrate teams of AI agents and to evalu
 I'm shipping one product every 3 weeks and logging each launch here.
 
 1. [Household Planner](https://github.com/urbanoleonardo/household-planner) (in progress)
+   - Stack: Grok, Linear
