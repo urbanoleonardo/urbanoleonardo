@@ -12,7 +12,12 @@ Most of my industry work is private, so this is where I build in public.
 
 ### How I build
 
-I build with coding agents. Cloud agents write small, stacked PRs, and separate agents review code, product, and UX before anything merges. See the [merged PRs](https://github.com/urbanoleonardo/household-planner/pulls?q=is%3Apr+is%3Amerged).
+I use these products to refine how I orchestrate teams of AI agents and to evaluate new tools before adopting them. Cloud agents write small, stacked PRs, and separate agents review code, product, and UX before anything merges. See the [merged PRs](https://github.com/urbanoleonardo/household-planner/pulls?q=is%3Apr+is%3Amerged).
+
+**Current stack**
+
+- **Grok:** coding and review agents
+- **Linear:** planning and issue tracking
 
 ### 2027: a new product every 3 weeks
 
